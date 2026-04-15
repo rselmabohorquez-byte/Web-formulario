@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>
+		Formularios HTML
+	</title>
+</head>
+<body>
+	<center>
+		<hr>
+			<h1>FORMULARIO DE SUGERENCIAS</h1>
+			<hr>
+				<br>
+			<img src="Buzón-de-Sugerencias.png" width="400px">
+			<br>
+			<br>
+			<form>
+				<label>
+					Introduzca su nombre, por favor:
+				</label>
+				<br>
+				<input type="text" id="nameUser" name="nameUser">
+				<br>
+				<br>
+				<label>
+					Introduzca sus apellidos, por favor:
+				</label>
+				<br>
+					<input type="text" name="surnameUser">
+				<br>
+				<br>
+				<label>
+					Introduzca su email, por favor:
+				</label>
+					<br>
+					<input type="email" name="emailUser">
+					<br>
+					<br>
+				<label>
+					Introduzca su sugerencia, por favor:
+				</label>
+					<br>
+					<textarea name="mensaje" rows="5" cols="33">
+					</textarea>
+					<br>
+					<br>
+				<label>
+					Introduzca su edad, por favor:
+				</label>
+					<br>
+					<input type="number" name="edad" min="0" max="120">
+					<br>
+					<br>
+				<label>
+					Introducir fecha de nacimiento, por favor:
+				</label>
+					<br>
+					<input type="date" name="fecha">
+					<br>
+					<br>
+					<input type="submit" value="Enviar Datos">
+					<br>
+					<br>
+					<input type="reset" value="Resetear">
+					<br>
+					<br>
+					<button onclick="btn1 ()">Ejecutar Funcíón</button>
+
+					<br>
+					<br>
+					<button onclick="btn2 ()">Web Diseñada por ... </button>
+
+
+					
+
+			</form>
+	</center>
+
+
+	<script>
+		alert('Hola soy una programadora !! ole !!');
+
+		function btn1() {
+			alert('En qué podemos ayudarte');
+		}
+		function btn2() {
+			alert('Chari Selma');
+		}
+	</script>
+
+
+</body>
+</html>
